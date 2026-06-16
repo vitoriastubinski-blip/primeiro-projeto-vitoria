@@ -1,0 +1,18 @@
+body{
+    background-color: #760031;
+}
+header{          
+    display: flex;
+h1{
+    color: #D51C39;
+    font-size: 60px;
+    text-align: center;
+} p{
+    color: #760031;
+    font-size: 40px;
+    text-align: center;
+}
+img{
+    width: 60%;
+    margin-left: 225px;
+}
